@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18">
+<title>AssetRipper Online — Unity Asset Extractor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a"></div><div class="ambient b"></div>
+<header class="topbar wrap">
+  <a class="brand" href="#"><span class="brand-icon">⬡</span><span>AssetRipper<span class="brand-light">.online</span></span></a>
+  <div class="top-right"><span class="status-dot"></span><span>INTERFEJS DEMO</span><a href="https://github.com/AssetRipper/AssetRipper" target="_blank" rel="noreferrer">Oficjalny projekt ↗</a></div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow"><span></span> UNITY ASSET WORKSPACE</div>
+    <h1>Twoje zasoby Unity.<br><em>W jednym miejscu.</em></h1>
+    <p class="lead">Przeglądaj i eksportuj zawartość projektów oraz buildów Unity — docelowo bezpośrednio w przeglądarce.</p>
+  </section>
+  <section class="workspace">
+    <div class="section-head"><div><div class="kicker">01 / IMPORT</div><h2>Dodaj pliki gry</h2></div><span class="pill">WERSJA TESTOWA</span></div>
+    <label class="dropzone" id="dropzone" for="fileInput">
+      <input id="fileInput" type="file" multiple>
+      <span class="upload-icon">↑</span>
+      <strong>Przeciągnij pliki tutaj</strong>
+      <span class="muted">lub <u>wybierz z urządzenia</u></span>
+      <span class="formats">ASSETS · BUNDLE · UNITY3D · APK · EXE · ZIP</span>
+    </label>
+    <div class="file-list" id="fileList" aria-live="polite"><span class="muted">Nie wybrano jeszcze żadnych plików.</span></div>
+    <div class="actions"><button id="analyze" class="primary" disabled>Analizuj pliki <span>→</span></button><span class="hint">Maksymalny rozmiar zależy od przyszłego serwera.</span></div>
+  </section>
+  <section class="features">
+    <div class="section-head"><div><div class="kicker">02 / MOŻLIWOŚCI</div><h2>Jedno miejsce na wszystkie assety</h2></div></div>
+    <div class="feature-grid">
+      <article><span class="feature-icon">▧</span><h3>Tekstury i obrazy</h3><p>Podgląd i eksport tekstur z projektów Unity.</p><span class="tag">PNG · TGA · JPEG</span></article>
+      <article><span class="feature-icon">◇</span><h3>Modele 3D</h3><p>Odzyskiwanie modeli i zasobów scen.</p><span class="tag">FBX · OBJ</span></article>
+      <article><span class="feature-icon">♫</span><h3>Dźwięk i wideo</h3><p>Wyodrębnianie multimediów z obsługiwanych buildów.</p><span class="tag">AUDIO · VIDEO</span></article>
+      <article><span class="feature-icon">▤</span><h3>Eksport projektu</h3><p>Przygotowanie odzyskanych zasobów do dalszej pracy.</p><span class="tag">UNITY · ZIP</span></article>
+    </div>
+  </section>
+  <section class="notice"><span class="notice-icon">i</span><div><strong>To na razie makieta interfejsu</strong><p>Wybór plików działa lokalnie w przeglądarce, ale ekstrakcja nie jest jeszcze podłączona. Do uruchomienia AssetRippera online potrzebny jest backend/serwer. Nie wysyłamy Twoich plików nigdzie.</p></div></section>
+</main>
+<footer class="wrap footer"><span>AssetRipper Online · Niezależny projekt społecznościowy</span><span>Nie jest powiązany z Unity Technologies.</span></footer>
+<script src="app.js"></script>
+</body></html>
