@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d18"><title>AssetRipper Online</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="#"><span>⬡</span> AssetRipper<span class="dim">.online</span></a><span class="online">● EKSTRAKTOR W PRZEGLĄDARCE</span></header>
+<main><section class="hero"><small>UNITY ASSET WORKSPACE</small><h1>Wyciągaj assety<br><em>bezpośrednio online.</em></h1><p>Pliki są analizowane lokalnie w Twojej przeglądarce. Nie wysyłamy ich na serwer.</p></section>
+<section class="panel"><div class="head"><div><small>01 / IMPORT</small><h2>Wybierz pliki gry Unity</h2></div><span class="tag">BETA</span></div>
+<label class="drop" id="drop"><input id="files" type="file" multiple><b class="up">↑</b><strong>Dotknij, aby wybrać pliki</strong><span>Możesz zaznaczyć kilka plików naraz</span><small>.bundle · .unity3d · .assets · .resS · .resource</small></label>
+<div id="chosen" class="muted">Nie wybrano plików.</div><button id="scan" disabled>Analizuj pliki <span>→</span></button>
+<div id="status" class="status">Gotowy. Wybierz pliki Unity, aby rozpocząć.</div></section>
+<section class="panel results" id="results" hidden><div class="head"><div><small>02 / WYNIKI</small><h2>Znalezione zasoby</h2></div><span id="count" class="tag"></span></div>
+<input id="search" class="search" placeholder="Szukaj po nazwie lub typie…">
+<div class="filters"><button data-filter="all" class="filter active">Wszystkie</button><button data-filter="Texture2D" class="filter">Tekstury</button><button data-filter="Sprite" class="filter">Sprite'y</button><button data-filter="TextAsset" class="filter">Teksty</button><button data-filter="Mesh" class="filter">Modele</button></div>
+<div id="list" class="asset-list"></div>
+<div id="preview" class="preview" hidden><div class="head"><h3 id="previewTitle">Podgląd</h3><button id="closePreview" class="secondary">Zamknij</button></div><div id="previewBody"></div></div></section>
+<section class="note"><b>Ważne</b><p>To uproszczony ekstraktor. Obsługa zależy od wersji Unity, kompresji i formatu pliku. Niektóre gry używają szyfrowania lub formatów, których ta biblioteka nie obsługuje. Na telefonie duże pliki mogą zużywać dużo pamięci.</p></section>
+</main><footer>AssetRipper Online · Niezależne narzędzie społecznościowe · Niepowiązane z Unity Technologies.</footer><script type="module" src="app.js"></script></body></html>
